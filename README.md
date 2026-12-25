@@ -1,1 +1,1 @@
-[![E2B Startup](https://img.shields.io/badge/E2B-Startup-blueviolet?style=for-the-badge)](https://e2b.dev)
+[![SPONSORED BY E2B FOR STARTUPS](https://img.shields.io/badge/SPONSORED%20BY-E2B%20FOR%20STARTUPS-ff3001?style=for-the-badge&labelColor=black)](https://e2b.dev/startups)
